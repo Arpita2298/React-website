@@ -1,0 +1,125 @@
+.pill {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 14px 22px;
+  border-radius: 999px;
+  box-shadow: 0 8px 28px rgba(0, 0, 0, 0.14);
+  cursor: pointer;
+  -webkit-user-select: none;
+  user-select: none;
+  white-space: nowrap;
+}
+
+.pill span {
+  font-size: 18px;
+  font-weight: 700;
+  letter-spacing: -0.3px;
+}
+
+/* Color variants */
+.blue {
+  background-color: #4361EE;
+  color: #ffffff;
+}
+
+.orange {
+  background-color: #E07B39;
+  color: #ffffff;
+}
+
+.dark {
+  background-color: #2D2D3A;
+  color: #ffffff;
+}
+
+.lavender {
+  background-color: #C8CBEE;
+  color: #3a3a5c;
+}
+
+/* Portal / message card */
+.portalCard {
+  background-color: #C8CBEE;
+  border-radius: 18px;
+  padding: 14px 16px;
+  box-shadow: 0 8px 28px rgba(0, 0, 0, 0.12);
+  cursor: pointer;
+  -webkit-user-select: none;
+  user-select: none;
+  width: 230px;
+  transition: background 0.3s ease;
+}
+
+[data-theme="dark"] .portalCard {
+  background-color: #2a2d4a;
+}
+
+.portalInner {
+  display: flex;
+  align-items: flex-start;
+  gap: 12px;
+}
+
+.avatarWrap {
+  position: relative;
+  flex-shrink: 0;
+  display: flex;
+  align-items: center;
+}
+
+.accentBar {
+  position: absolute;
+  left: 0;
+  top: 0;
+  width: 3px;
+  height: 100%;
+  background: #f97316;
+  border-radius: 99px;
+}
+
+.avatar {
+  margin-left: 10px;
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  background: linear-gradient(135deg, #fbbf24, #f97316);
+  color: #fff;
+  font-weight: 700;
+  font-size: 13px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.portalText {
+  flex: 1;
+  min-width: 0;
+}
+
+.portalName {
+  font-weight: 700;
+  font-size: 13px;
+  color: #2d2d3a;
+}
+
+[data-theme="dark"] .portalName {
+  color: #ffffff;
+}
+
+.portalMsg {
+  font-size: 12px;
+  color: #5a5a7a;
+  margin-top: 3px;
+  line-height: 1.5;
+}
+
+[data-theme="dark"] .portalMsg {
+  color: #aaaacc;
+}
+
+.portalMeta {
+  font-size: 10px;
+  color: #9090aa;
+  margin-top: 5px;
+}

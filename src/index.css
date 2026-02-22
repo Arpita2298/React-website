@@ -1,0 +1,31 @@
+*, *::before, *::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+:root {
+  --bg: #eef1f8;
+  --text-heading: #2d2d3a;
+  --text-sub: #6b6b8e;
+  --blob-opacity: 0.45;
+}
+
+[data-theme="dark"] {
+  --bg: #0f1117;
+  --text-heading: #ffffff;
+  --text-sub: #9090aa;
+  --blob-opacity: 0.15;
+}
+
+body {
+  font-family: 'Plus Jakarta Sans', sans-serif;
+  background-color: var(--bg);
+  transition: background-color 0.4s ease;
+  min-height: 100vh;
+}
+
+/* Scrollbar */
+::-webkit-scrollbar { width: 6px; }
+::-webkit-scrollbar-track { background: transparent; }
+::-webkit-scrollbar-thumb { background: #c5c8e0; border-radius: 3px; }
