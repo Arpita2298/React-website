@@ -70,3 +70,9 @@ src/
 ├── index.js                    # React entry point
 └── index.css                   # Global styles + CSS variables
 ```
+
+
+<img width="1340" height="660" alt="image" src="https://github.com/user-attachments/assets/06ba14ab-8032-4001-bc07-4a56f2694d38" />
+
+<img width="1324" height="652" alt="image" src="https://github.com/user-attachments/assets/670ac59b-b718-49f4-82c7-e9a2ba688eb5" />
+
